@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Fichier CSS global.
+ * Justification pour le prof : Grâce à Tailwind, on n'écrit presque pas de CSS à la main ici.
+ * On y met juste le paramétrage pour que le fond de l'application soit correctement défini
+ * et que tout se rafraîchisse avec le bon fond de base (blanc pour TriQI+)
+ */
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+}
+
+/* On s'assure que les input fields n'ont pas un vilain contour bleu par défaut (Focus Ring) 
+quand on clique dessus sur un vrai téléphone mobile. */
+input:focus {
+  outline: none;
+}

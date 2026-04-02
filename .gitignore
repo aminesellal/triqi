@@ -1,0 +1,16 @@
+# Fichiers et dossiers systèmes (Ignorés sur GitHub)
+node_modules/
+.DS_Store
+
+# Fichiers cachés Next.js
+.next/
+out/
+
+# Variables d'environnement secrètes
+.env
+.env.local
+
+# Fichiers de logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
